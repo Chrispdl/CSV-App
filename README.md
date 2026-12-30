@@ -16,7 +16,7 @@ Cadastrar contatos (nome, número e e-mail) pelo terminal e salvá-los em um arq
 ## Organização dos arquivos
 
 ```
-csv_app/
+CSV_App/
 ├── index.js               Ponto de entrada
 ├── app.js                 Fluxo principal da aplicação
 ├── prompts.js             Perguntas feitas no terminal
@@ -30,7 +30,7 @@ csv_app/
 
 ## Como rodar
 
-Requer Node.js e npm (testado no Node.js 22). Dentro da pasta `csv_app`:
+Requer Node.js e npm (testado no Node.js 22). Dentro da pasta `CSV_App`:
 
 ```bash
 npm install
